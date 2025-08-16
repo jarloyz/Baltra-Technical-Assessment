@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+APScheduler
+httpx
+pydantic-settings
+python-dateutil
+alembic
+pytest
